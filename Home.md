@@ -1,8 +1,10 @@
 Stuff to do
 
-- [ ] update readme
-- [ ] set up a layout
-- [ ] hook up EffectComposer, try to render to a texture
-- [ ] state management
-  - redux sux
-  - research mobx
+- try out multitrack audio wavesurfer
+- implement looping audio/video
+- allow recording a variation over time via some input (slider, knob)
+- audio reactive variations
+- allow a different domain for splines
+- calculate normals for LEDs, modify intensity based on viewing angle
+- implement points perspective for canopy mesh
+
