@@ -2,9 +2,9 @@ Stuff to do
 
 - try out multitrack audio wavesurfer
 - implement looping audio/video
+- allow a different domain for splines
 - allow recording a variation over time via some input (slider, knob)
 - audio reactive variations
-- allow a different domain for splines
 - modify intensity based on viewing angle
 - implement points perspective for canopy mesh
 
