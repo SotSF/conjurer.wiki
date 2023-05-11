@@ -5,7 +5,6 @@ Stuff to do
 - allow a different domain for splines
 - allow recording a variation over time via some input (slider, knob)
 - audio reactive variations
-- modify intensity based on viewing angle
 - implement points perspective for canopy mesh
 
 Pattern/effect ideas
