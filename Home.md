@@ -1,5 +1,7 @@
 Stuff to do
 
+- change out variation popovers with something better
+- allow editing sine parameters via min/max
 - try out multitrack audio wavesurfer
 - implement looping audio/video
 - allow a different domain for splines
