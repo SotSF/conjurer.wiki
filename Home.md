@@ -1,8 +1,9 @@
 Stuff to do
 
 - change out variation popovers with something better
-- try out multitrack audio wavesurfer
-- implement looping audio/video
+- allow viewing canopy on side
+- try out multitrack audio wavesurfer (waiting on fixes)
+- implement looping audio/video (waiting on fixes)
 - allow a different domain for splines
 - allow recording a variation over time via some input (slider, knob)
 - audio reactive variations
