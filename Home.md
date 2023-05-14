@@ -1,6 +1,7 @@
 Stuff to do
 
 - change out variation popovers with something better
+- implement copying/pasting variations
 - allow recording a variation over time via some input (slider, knob)
 - audio reactive variations
 - try out multitrack audio wavesurfer
