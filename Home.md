@@ -1,7 +1,6 @@
 Stuff to do
 
 - change out variation popovers with something better
-- allow a different domain for splines
 - allow recording a variation over time via some input (slider, knob)
 - audio reactive variations
 - try out multitrack audio wavesurfer
