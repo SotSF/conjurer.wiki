@@ -4,6 +4,7 @@ Stuff to do
 - allow recording a variation over time via some input (slider, knob)
 - audio reactive variations
 - try out multitrack audio wavesurfer
+- implement CanvasLiner (CanvasSpliner but with linear segments)
 
 Pattern/effect ideas
 
