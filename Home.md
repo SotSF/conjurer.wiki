@@ -5,6 +5,8 @@ Stuff to do
 - audio reactive variations
 - try out multitrack audio wavesurfer
 - implement CanvasLiner (CanvasSpliner but with linear segments)
+- display LEDs as circles
+- simulate the infinity mirror
 
 Pattern/effect ideas
 
