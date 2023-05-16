@@ -13,4 +13,3 @@ Pattern/effect ideas
 
 - effect: 2d simplex noise/cloud mask
 - pattern: star field
-- pattern: pulsing waves of color
