@@ -1,7 +1,6 @@
 Stuff to do
 
 - set a max gl_PointSize based on canvas resolution
-- persist to s3
 - change out variation popovers with something better
 - implement copying/pasting variations
 - allow recording a variation over time via some input (slider, knob)
