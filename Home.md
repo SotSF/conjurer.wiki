@@ -1,5 +1,6 @@
 Stuff to do
 
+- implement multiple layers
 - set a max gl_PointSize based on canvas resolution
 - change out variation popovers with something better
 - implement copying/pasting variations
@@ -13,4 +14,4 @@ Stuff to do
 Pattern/effect ideas
 
 - effect: 2d simplex noise/cloud mask
-- pattern: star field
+- effect: make grayscale/black+white
