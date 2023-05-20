@@ -1,14 +1,13 @@
 Stuff to do
 
 - implement multiple layers
-- set a max gl_PointSize based on canvas resolution
 - change out variation popovers with something better
 - implement copying/pasting variations
+- implement CanvasLiner (CanvasSpliner but with linear segments)
 - allow recording a variation over time via some input (slider, knob)
 - audio reactive variations
 - try out multitrack audio wavesurfer
-- implement CanvasLiner (CanvasSpliner but with linear segments)
-- display LEDs as circles
+- set a max gl_PointSize based on canvas resolution
 - simulate the infinity mirror
 
 Pattern/effect ideas
