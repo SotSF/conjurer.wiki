@@ -9,6 +9,7 @@ Stuff to do
 - try out multitrack audio wavesurfer
 - set a max gl_PointSize based on canvas resolution
 - simulate the infinity mirror
+- make [some of these easing functions](https://easings.net/) into parameter variations
 
 Pattern/effect ideas
 
