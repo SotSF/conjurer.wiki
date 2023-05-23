@@ -1,6 +1,5 @@
 Stuff to do
 
-- implement multiple layers
 - change out variation popovers with something better
 - implement copying/pasting variations
 - implement CanvasLiner (CanvasSpliner but with linear segments)
