@@ -1,8 +1,10 @@
 Stuff to do
 
+- change out variation popovers with something better!
+- having to extend variations: be able to include a flat variation up to a point
+- jitter when introducing new layer: one frame is drawn with old parameters probably
 - playground: editable min and max
 - implement 3+ layers
-- change out variation popovers with something better
 - implement copying/pasting variations
 - implement CanvasLiner (CanvasSpliner but with linear segments)
 - allow recording a variation over time via some input (slider, knob)
