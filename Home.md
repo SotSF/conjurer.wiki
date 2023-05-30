@@ -8,6 +8,7 @@ Stuff to do
 - allow recording a variation over time via some input (slider, knob)
 - audio reactive variations
 - audio volume control
+- some kind of global dimming solution
 - set a max gl_PointSize based on canvas resolution
 - simulate the infinity mirror
 - make [some of these easing functions](https://easings.net/) into parameter variations
