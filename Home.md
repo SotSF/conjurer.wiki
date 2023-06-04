@@ -25,4 +25,4 @@
 - effect: 2d simplex noise/cloud mask
 - effect: make grayscale/black+white
 - effect: tiling, like shaper, manipulates image rather than just masking
-- pulse pattern: vary the phase y for spiralling effect
+- pulse pattern: vary the phase over y for spiralling effect
