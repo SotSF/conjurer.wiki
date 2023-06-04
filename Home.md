@@ -1,8 +1,13 @@
-Stuff to do
+# Stuff to do
 
-- change out variation popovers with something better!
-- having to extend variations: be able to include a flat variation up to a point
+## Bugs
+
+- when two layers are active and the first layer has effects, only shows first layer WITHOUT effects
 - jitter when introducing new layer: one frame is drawn with old parameters probably
+
+## Features
+
+- having to extend variations: be able to include a flat variation up to a point
 - playground: editable min and max
 - implement 3+ layers
 - implement copying/pasting variations
@@ -15,8 +20,8 @@ Stuff to do
 - simulate the infinity mirror
 - make [some of these easing functions](https://easings.net/) into parameter variations
 
-Pattern/effect ideas
+## Pattern/effect ideas
 
 - effect: 2d simplex noise/cloud mask
 - effect: make grayscale/black+white
-- effect: tiling, like shaper
+- effect: tiling, like shaper, manipulates image rather than just masking
