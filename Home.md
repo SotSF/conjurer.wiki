@@ -2,8 +2,7 @@
 
 ## Bugs
 
-- when two layers are active and the first layer has effects, only shows first layer WITHOUT effects
-- jitter when introducing new layer: one frame is drawn with old parameters probably
+- occasional jitter when introducing new layer: one frame is drawn with old parameters probably?
 
 ## Features
 
