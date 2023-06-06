@@ -2,8 +2,6 @@
 
 ## Bugs
 
-- occasional jitter when introducing new layer: one frame is drawn with old parameters probably?
-
 ## Features
 
 - having to extend variations: be able to include a flat variation up to a point
