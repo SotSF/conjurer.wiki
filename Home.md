@@ -9,6 +9,7 @@
 - sliders should have editable min and max (currently clamped to 0-1)
 - allow editing parameters for effects
 - (big) integrate variations to allow changing parameters over time automatically
+- (big) implement layers and crossfading
 
 ### Variations
 
