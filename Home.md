@@ -12,6 +12,7 @@
 
 ### Variations
 
+- create a Random variation
 - having to extend variations: be able to include a flat variation up to a point
 - implement copying/pasting variations
 - implement CanvasLiner (CanvasSpliner but with linear segments)
