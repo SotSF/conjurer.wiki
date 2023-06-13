@@ -39,3 +39,4 @@
 - pulse: provide colors via uniforms
 - do something with a neon/bladerunner style color scheme
 - play with smoothly interpolating cartesian->polar and vice versa 
+- build centered polygons layer by layer
