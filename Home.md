@@ -2,6 +2,8 @@
 
 ## Bugs
 
+- audio looping region selection creates large region sometimes
+
 ## Features
 
 ### Playground
