@@ -31,6 +31,7 @@
 
 ### Other
 
+- audio loading spinner
 - audio volume control
 - some kind of global dimming solution
 - set a max gl_PointSize based on canvas resolution
