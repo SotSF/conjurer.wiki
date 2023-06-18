@@ -2,6 +2,7 @@
 
 ## Bugs
 
+- doesn't transmit data in background because tick relies on requestAnimationFrame
 - audio looping region selection creates large region sometimes
 
 ## Features
