@@ -24,10 +24,12 @@
 
 ### Timeline
 
+- autoscroll to follow playhead
 - implement 3+ layers
 
 ### Other
 
+- implement sending different types of websocket events
 - audio volume control
 - some kind of global dimming solution
 - set a max gl_PointSize based on canvas resolution
