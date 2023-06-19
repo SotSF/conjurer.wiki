@@ -21,7 +21,6 @@
 - implement CanvasLiner (CanvasSpliner but with linear segments)
 - allow recording a variation over time via some input (slider, knob)
 - audio reactive variations
-- make [some of these easing functions](https://easings.net/) into variations
 
 ### Timeline
 
