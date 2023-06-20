@@ -24,7 +24,6 @@
 
 ### Timeline
 
-- autoscroll to follow playhead
 - implement 3+ layers
 
 ### Other
