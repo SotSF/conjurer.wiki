@@ -17,6 +17,7 @@
 
 ### Variations
 
+- implement [drag selection](https://github.com/daybrush/selecto/tree/master/packages/react-selecto)
 - create a Random variation
 - implement copying/pasting variations
 - implement CanvasLiner (CanvasSpliner but with linear segments)
