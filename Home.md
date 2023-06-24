@@ -3,7 +3,6 @@
 ## Bugs
 
 - parameter values aren't saved if last variation is deleted
-- doesn't transmit data in background because tick relies on requestAnimationFrame
 - audio looping region selection creates large region sometimes
 
 ## Features
@@ -32,7 +31,6 @@
 
 - implement sending different types of websocket events
 - audio volume control
-- some kind of global dimming solution
 - set a max gl_PointSize based on canvas resolution
 - simulate the infinity mirror
 
