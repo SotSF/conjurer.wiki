@@ -2,7 +2,6 @@
 
 ## Bugs
 
-- parameter values aren't saved if last variation is deleted
 - audio looping region selection creates large region sometimes
 
 ## Features
