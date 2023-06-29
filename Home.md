@@ -7,6 +7,8 @@
 
 ## Features
 
+- share button: create a link that anyone can visit to view a experience in a clean (non-edit) way
+
 ### Playground
 
 - sliders should have editable min and max (currently clamped to 0-1)
