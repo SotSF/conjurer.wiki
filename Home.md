@@ -2,8 +2,6 @@
 
 ## Bugs
 
-- audio looping region selection creates large region sometimes
-
 ## Features
 
 - share button: create a link that anyone can visit to view a experience in a clean (non-edit) way
