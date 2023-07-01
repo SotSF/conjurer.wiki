@@ -35,6 +35,4 @@
 
 ## Pattern/effect ideas
 
-- pulse: allow editing the color of the wavefront
-- pulse: provide colors via uniforms
 - do something with a neon/bladerunner style color scheme
