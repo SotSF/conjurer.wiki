@@ -12,6 +12,7 @@
 - allow more than one effect
 - (big) integrate variations to allow changing parameters over time automatically
 - (big) implement layers and crossfading
+- share button: share a link of pattern+effect(s)
 
 ### Variations
 
@@ -30,9 +31,9 @@
 
 - implement sending different types of websocket events
 - audio volume control
-- set a max gl_PointSize based on canvas resolution
 - simulate the infinity mirror
 
 ## Pattern/effect ideas
 
 - do something with a neon/bladerunner style color scheme
+- add a color palette to construct
