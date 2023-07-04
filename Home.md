@@ -25,6 +25,8 @@
 
 ### Timeline
 
+- markers: time, name, color, notes
+- rename layers
 - implement 3+ layers
 
 ### Other
