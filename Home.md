@@ -9,7 +9,6 @@
 ### Playground
 
 - sliders should have editable min and max (currently clamped to 0-1)
-- allow more than one effect
 - (big) integrate variations to allow changing parameters over time automatically
 - (big) implement layers and crossfading
 - share button: share a link of pattern+effect(s)
