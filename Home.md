@@ -4,6 +4,7 @@
 
 ## Features
 
+- "new experience" menu item: create a blank experience with name "untitled"
 - share button: create a link that anyone can visit to view a experience in a clean (non-edit) way
 
 ### Playground
