@@ -9,6 +9,8 @@
 
 ### Playground
 
+- editable palette parameters
+- come up with palette presets
 - sliders should have editable min and max (currently clamped to 0-1)
 - (big) integrate variations to allow changing parameters over time automatically
 - (big) implement layers and crossfading
