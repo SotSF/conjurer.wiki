@@ -2,6 +2,9 @@
 
 ## Bugs
 
+- loading conjurer in vertical mode leaves screen in wonky state
+- voice clicking to select some variations also clones them
+
 ## Features
 
 - "new experience" menu item: create a blank experience with name "untitled"
