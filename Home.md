@@ -2,7 +2,6 @@
 
 ## Bugs
 
-- loading conjurer in vertical mode leaves screen in wonky state
 - voice clicking to select some variations also clones them
 
 ## Features
