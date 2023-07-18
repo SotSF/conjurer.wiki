@@ -6,14 +6,12 @@
 
 ## Features
 
-- "new experience" menu item: create a blank experience with name "untitled"
 - share button: create a link that anyone can visit to view a experience in a clean (non-edit) way
 
 ### Playground
 
 - editable palette parameters
 - come up with palette presets
-- sliders should have editable min and max (currently clamped to 0-1)
 - (big) integrate variations to allow changing parameters over time automatically
 - (big) implement layers and crossfading
 - share button: share a link of pattern+effect(s)
