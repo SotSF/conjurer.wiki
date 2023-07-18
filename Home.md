@@ -11,7 +11,7 @@
 ### Playground
 
 - editable palette parameters
-- come up with palette presets
+- come up with palette presets (neon/bladerunner)
 - (big) integrate variations to allow changing parameters over time automatically
 - (big) implement layers and crossfading
 - share button: share a link of pattern+effect(s)
@@ -29,6 +29,8 @@
 
 - markers: time, name, color, notes
 - implement 3+ layers
+- minimap
+- add loop button to block
 
 ### Other
 
@@ -38,5 +40,4 @@
 
 ## Pattern/effect ideas
 
-- do something with a neon/bladerunner style color scheme
 - add a color palette to construct
