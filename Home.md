@@ -3,6 +3,7 @@
 ## Bugs
 
 - voice clicking to select some variations also clones them
+- hot reloading playground does not save effect state
 
 ## Features
 
