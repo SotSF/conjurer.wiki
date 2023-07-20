@@ -28,10 +28,11 @@
 
 ### Timeline
 
+- beatmatching/tooling to line up blocks+variations to the beats of a song
 - markers: time, name, color, notes
 - implement 3+ layers
 - minimap
-- add loop button to block
+- add loop button to block (should show looping region)
 
 ### Other
 
