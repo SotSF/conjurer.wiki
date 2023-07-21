@@ -31,6 +31,7 @@
 - beatmatching/tooling to line up blocks+variations to the beats of a song
 - implement 3+ layers
 - minimap
+- persist markers
 
 ### Other
 
