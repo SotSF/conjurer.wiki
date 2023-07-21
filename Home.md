@@ -4,6 +4,7 @@
 
 - voice clicking to select some variations also clones them
 - hot reloading playground does not save effect state
+- markers probably don't work with looping
 
 ## Features
 
