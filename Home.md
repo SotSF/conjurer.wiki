@@ -22,7 +22,6 @@
 
 - implement [drag selection](https://github.com/daybrush/selecto/tree/master/packages/react-selecto)
 - create a Random variation
-- implement copying/pasting variations
 - implement CanvasLiner (CanvasSpliner but with linear segments)
 - allow recording a variation over time via some input (slider, knob)
 - audio reactive variations (implement [this](https://github.com/califken/node-audio-peaks/blob/main/index.js) in a web worker?)
