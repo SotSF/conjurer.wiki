@@ -2,8 +2,6 @@
 
 ## Bugs
 
-- voice clicking to select some variations also clones them
-- hot reloading playground does not save effect state
 - markers probably don't work with looping
 
 ## Features
@@ -24,7 +22,6 @@
 - create a Random variation
 - implement CanvasLiner (CanvasSpliner but with linear segments)
 - allow recording a variation over time via some input (slider, knob)
-- audio reactive variations (implement [this](https://github.com/califken/node-audio-peaks/blob/main/index.js) in a web worker?)
 
 ### Timeline
 
@@ -36,7 +33,6 @@
 ### Other
 
 - implement sending different types of websocket events
-- audio volume control
 - simulate the infinity mirror
 
 ## Pattern/effect ideas
