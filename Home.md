@@ -2,15 +2,12 @@
 
 ## Bugs
 
-- markers probably don't work with looping
-
 ## Features
 
 - share button: create a link that anyone can visit to view a experience in a clean (non-edit) way
 
 ### Playground
 
-- editable palette parameters
 - come up with palette presets (neon/bladerunner)
 - (big) integrate variations to allow changing parameters over time automatically
 - (big) implement layers and crossfading
@@ -28,7 +25,6 @@
 - beatmatching/tooling to line up blocks+variations to the beats of a song
 - implement 3+ layers
 - minimap
-- persist markers
 
 ### Other
 
