@@ -2,6 +2,9 @@
 
 ## Bugs
 
+- when fully zoomed out, you can easily see the playhead/wavesurfer desync
+- performance issue with queen of all everything
+
 ## Features
 
 - share button: create a link that anyone can visit to view a experience in a clean (non-edit) way
