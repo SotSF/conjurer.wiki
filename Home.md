@@ -2,8 +2,8 @@
 
 ## Bugs
 
-- when fully zoomed out, you can easily see the playhead/wavesurfer desync
-- performance issue with queen of all everything
+- lingering playhead/wavesurfer desync issues
+- markers not persisting
 
 ## Features
 
