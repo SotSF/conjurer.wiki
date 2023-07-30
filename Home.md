@@ -3,10 +3,13 @@
 ## Bugs
 
 - lingering playhead/wavesurfer desync issues
-- markers not persisting
+- markers staying around when switching tracks in playlist
 
 ## Features
 
+- playlist: persist
+- playlist: reorder experience
+- playlist: delete experience
 - share button: create a link that anyone can visit to view a experience in a clean (non-edit) way
 
 ### Playground
