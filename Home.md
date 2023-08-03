@@ -3,6 +3,7 @@
 ## Bugs
 
 - lingering playhead/wavesurfer desync issues
+- mobile: never loads audio
 - markers staying around when switching tracks in playlist
 
 ## Features
