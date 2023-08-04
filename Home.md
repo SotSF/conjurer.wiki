@@ -2,6 +2,7 @@
 
 ## Bugs
 
+- many spline variations in a row: graphs don't line up with calculated values 
 - lingering playhead/wavesurfer desync issues
 - mobile: never loads audio
 - markers staying around when switching tracks in playlist
