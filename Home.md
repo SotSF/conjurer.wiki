@@ -1,10 +1,14 @@
 # Stuff to do
 
+## Pre-playa
+
+- beatmatching/tooling to line up blocks+variations to the beats of a song
+- make a mobile controller
+- performance mode: lock zoom
+
 ## Bugs
  
-- lingering playhead/wavesurfer desync issues
 - mobile: never loads audio
-- markers staying around when switching tracks in playlist
 
 ## Features
 
@@ -27,13 +31,11 @@
 
 ### Timeline
 
-- beatmatching/tooling to line up blocks+variations to the beats of a song
 - implement 3+ layers
 - minimap
 
 ### Other
 
-- make a mobile controller
 - implement sending different types of websocket events
 - simulate the infinity mirror
 
