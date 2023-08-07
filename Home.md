@@ -8,8 +8,7 @@
 - audio latency slider
 
 ## Bugs
- 
-- mobile: never loads audio
+
 
 ## Features
 
