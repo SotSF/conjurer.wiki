@@ -4,7 +4,7 @@
 
 - beatmatching/tooling to line up blocks+variations to the beats of a song
 - make a mobile controller
-- performance mode: lock zoom
+- performance mode: lock zoom, maybe don't render anything inside of blocks?
 - audio latency slider
 
 ## Bugs
