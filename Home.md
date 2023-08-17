@@ -2,13 +2,14 @@
 
 ## Pre-playa
 
-- beatmatching/tooling to line up blocks+variations to the beats of a song
-- make a mobile controller
+- controller: format for mobile
 - performance mode: lock zoom, maybe don't render anything inside of blocks?
 - audio latency slider
+- playground: implement checkbox for parameters with step 1, 0 to 1
 
 ## Bugs
 
+-
 
 ## Features
 
@@ -38,6 +39,7 @@
 
 - implement sending different types of websocket events
 - simulate the infinity mirror
+- beatmatching/tooling to line up blocks+variations to the beats of a song
 
 ## Pattern/effect ideas
 
