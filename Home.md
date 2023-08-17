@@ -2,6 +2,10 @@
 
 ## Pre-playa
 
+- try to minimize draw calls
+- maybe remove opacity layer stuff?
+- look into reuse of threejs fiber components rather than destroying/recreating. Maybe use [layers](https://threejs.org/docs/#api/en/core/Layers)
+- camera frustum: make as small as possible
 - controller: format for mobile
 - performance mode: lock zoom, maybe don't render anything inside of blocks?
 - audio latency slider
