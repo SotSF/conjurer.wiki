@@ -2,10 +2,9 @@
 
 ## Pre-playa
 
-- try to minimize draw calls
-- maybe remove opacity layer stuff?
 - look into reuse of threejs fiber components rather than destroying/recreating. Maybe use [layers](https://threejs.org/docs/#api/en/core/Layers)
 - camera frustum: make as small as possible
+- controller: integrate variations to allow changing parameters over time automatically
 - controller: format for mobile
 - performance mode: lock zoom, maybe don't render anything inside of blocks?
 - audio latency slider
@@ -23,7 +22,6 @@
 ### Playground
 
 - come up with palette presets (neon/bladerunner)
-- (big) integrate variations to allow changing parameters over time automatically
 - (big) implement layers and crossfading
 - share button: share a link of pattern+effect(s)
 
