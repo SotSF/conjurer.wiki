@@ -5,7 +5,6 @@
 - controller: integrate variations to allow changing parameters over time automatically
 - performance mode: lock zoom, maybe don't render anything inside of blocks?
 - audio latency slider
-- playground: implement checkbox for parameters with step 1, 0 to 1
 
 ## Bugs
 
