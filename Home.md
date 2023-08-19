@@ -2,10 +2,7 @@
 
 ## Pre-playa
 
-- look into reuse of threejs fiber components rather than destroying/recreating. Maybe use [layers](https://threejs.org/docs/#api/en/core/Layers)
-- camera frustum: make as small as possible
 - controller: integrate variations to allow changing parameters over time automatically
-- controller: format for mobile
 - performance mode: lock zoom, maybe don't render anything inside of blocks?
 - audio latency slider
 - playground: implement checkbox for parameters with step 1, 0 to 1
