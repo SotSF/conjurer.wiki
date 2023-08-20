@@ -8,7 +8,7 @@
 
 ## Bugs
 
--
+- double clicking does not always extend scalar variations
 
 ## Features
 
