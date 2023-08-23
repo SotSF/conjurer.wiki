@@ -2,11 +2,10 @@
 
 ## Pre-playa
 
-- controller: integrate variations to allow changing parameters over time automatically
-- performance mode: lock zoom, maybe don't render anything inside of blocks?
-- audio latency slider
 - save playground pattern and effect settings locally
 - allow creating presets in playground that can be saved/loaded locally
+- performance mode: lock zoom, maybe don't render anything inside of blocks?
+- audio latency slider
 
 ## Bugs
 
