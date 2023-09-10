@@ -16,6 +16,7 @@
 
 ### Playground
 
+- namespace presets between the playground and controller pages
 - come up with palette presets (neon/bladerunner)
 - (big) implement layers and crossfading
 - share button: share a link of pattern+effect(s)
