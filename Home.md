@@ -1,10 +1,5 @@
 # Stuff to do
 
-## Pre-playa
-
-- performance mode: lock zoom, maybe don't render anything inside of blocks?
-- audio latency slider
-
 ## Bugs
 
 - double clicking does not always extend scalar variations
@@ -16,7 +11,6 @@
 
 ### Playground
 
-- namespace presets between the playground and controller pages
 - come up with palette presets (neon/bladerunner)
 - (big) implement layers and crossfading
 - share button: share a link of pattern+effect(s)
@@ -38,6 +32,7 @@
 - implement sending different types of websocket events
 - simulate the infinity mirror
 - beatmatching/tooling to line up blocks+variations to the beats of a song
+- audio latency slider
 
 ## Pattern/effect ideas
 
