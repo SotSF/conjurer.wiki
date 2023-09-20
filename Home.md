@@ -25,7 +25,6 @@
 ### Timeline
 
 - implement 3+ layers
-- minimap
 
 ### Other
 
