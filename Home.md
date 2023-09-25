@@ -28,9 +28,10 @@
 
 ### Other
 
+- beat mapper page song selector
+- song metadata persisted
 - implement sending different types of websocket events
 - simulate the infinity mirror
-- beatmatching/tooling to line up blocks+variations to the beats of a song
 - audio latency slider
 
 ## Pattern/effect ideas
