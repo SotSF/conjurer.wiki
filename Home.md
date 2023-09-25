@@ -6,7 +6,6 @@
 
 ## Features
 
-- playlist: persist
 - share button: create a link that anyone can visit to view a experience in a clean (non-edit) way
 
 ### Playground
@@ -17,7 +16,7 @@
 
 ### Variations
 
-- implement [drag selection](https://github.com/daybrush/selecto/tree/master/packages/react-selecto)
+- implement [drag selection](https://github.com/daybrush/selecto/tree/master/packages/react-selecto)?
 - create a Random variation
 - implement CanvasLiner (CanvasSpliner but with linear segments)
 - allow recording a variation over time via some input (slider, knob)
@@ -30,7 +29,6 @@
 
 - beat mapper page song selector
 - song metadata persisted
-- implement sending different types of websocket events
 - simulate the infinity mirror
 - audio latency slider
 
