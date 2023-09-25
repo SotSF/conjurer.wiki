@@ -6,12 +6,13 @@
 
 ## Features
 
-- share button: create a link that anyone can visit to view a experience in a clean (non-edit) way
+### Conjurer page
 
-### Playground
+- share button: create a link that anyone can visit to view an experience in a clean (non-edit) way
+
+### Playground page
 
 - come up with palette presets (neon/bladerunner)
-- (big) implement layers and crossfading
 - share button: share a link of pattern+effect(s)
 
 ### Variations
@@ -19,11 +20,6 @@
 - implement [drag selection](https://github.com/daybrush/selecto/tree/master/packages/react-selecto)?
 - create a Random variation
 - implement CanvasLiner (CanvasSpliner but with linear segments)
-- allow recording a variation over time via some input (slider, knob)
-
-### Timeline
-
-- implement 3+ layers
 
 ### Other
 
@@ -34,4 +30,4 @@
 
 ## Pattern/effect ideas
 
-- add a color palette to construct
+-
