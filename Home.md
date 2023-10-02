@@ -23,8 +23,6 @@
 
 ### Other
 
-- beat mapper page song selector
-- song metadata persisted
 - simulate the infinity mirror
 - audio latency slider
 
