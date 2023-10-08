@@ -27,7 +27,6 @@
 
 - simulate the infinity mirror
 - audio latency slider
-- tag the commit that was used on playa 2023
 
 ## Pattern/effect ideas
 
