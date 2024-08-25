@@ -8,7 +8,6 @@
 
 ### Conjurer page
 
-- share button: create a link that anyone can visit to view an experience in a clean (non-edit) way
 - reimplement parameter view header color or icon when multiple variations
 - show viewport window on audio minimap
 
